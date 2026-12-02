@@ -1,0 +1,8 @@
+title: Enormous Night
+description: >-
+  Your site description.
+url: "https://enormousnight.com"
+baseurl: ""
+theme: minima
+plugins:
+  - jekyll-feed
