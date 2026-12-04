@@ -1,0 +1,33 @@
+---
+layout: default
+title: Home
+---
+{% if paginator.page == 1 %}
+<p class="intro">{{ site.intro }}</p>
+{% endif %}
+
+{% if paginator.posts.size > 0 %}
+<ol class="post-list">
+  {% for post in paginator.posts %}
+  <li class="post-item">
+    <p class="meta">
+      <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%B %-d, %Y" }}</time>
+      {% if post.tags.size > 0 %}<span aria-hidden="true">&middot;</span> {{ post.tags | join: ", " }}{% endif %}
+    </p>
+    <h2><a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a></h2>
+    {% if post.subtitle %}<p class="subtitle">{{ post.subtitle | escape }}</p>{% endif %}
+    <p class="excerpt">{{ post.excerpt | strip_html | normalize_whitespace | truncatewords: 45 }}</p>
+  </li>
+  {% endfor %}
+</ol>
+{% else %}
+<p class="empty">No posts yet.</p>
+{% endif %}
+
+{% if paginator.total_pages > 1 %}
+<nav class="pager" aria-label="Pages">
+  {% if paginator.next_page %}<a href="{{ paginator.next_page_path | relative_url }}">Older posts</a>{% else %}<span></span>{% endif %}
+  <span class="pager-count">Page {{ paginator.page }} of {{ paginator.total_pages }}</span>
+  {% if paginator.previous_page %}<a href="{{ paginator.previous_page_path | relative_url }}">Newer posts</a>{% else %}<span></span>{% endif %}
+</nav>
+{% endif %}

@@ -1,0 +1,39 @@
+---
+layout: default
+---
+{% assign words = content | number_of_words %}
+{% assign minutes = words | divided_by: 230 | plus: 1 %}
+<article class="post">
+  <header class="post-header">
+    <p class="meta">
+      <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%B %-d, %Y" }}</time>
+      <span aria-hidden="true">&middot;</span> {{ minutes }} min read
+    </p>
+    <h1>{{ page.title | escape }}</h1>
+    {% if page.subtitle %}<p class="subtitle">{{ page.subtitle | escape }}</p>{% endif %}
+  </header>
+
+  {% if page.image %}
+  <figure class="lead-image">
+    <img src="{{ page.image | relative_url }}" alt="{{ page.image_alt | default: '' | escape }}">
+    {% if page.image_caption %}<figcaption>{{ page.image_caption | escape }}</figcaption>{% endif %}
+  </figure>
+  {% endif %}
+
+  <div class="prose">
+    {{ content }}
+  </div>
+
+  <footer class="post-footer">
+    {% if page.tags.size > 0 %}
+    <p class="tags">
+      {% for tag in page.tags %}<a href="{{ '/tags/' | relative_url }}#{{ tag | slugify }}">{{ tag }}</a>{% endfor %}
+    </p>
+    {% endif %}
+    <nav class="post-nav" aria-label="More posts">
+      {% if page.previous %}<a class="prev" href="{{ page.previous.url | relative_url }}"><span>Older</span>{{ page.previous.title | escape }}</a>{% endif %}
+      {% if page.next %}<a class="next" href="{{ page.next.url | relative_url }}"><span>Newer</span>{{ page.next.title | escape }}</a>{% endif %}
+    </nav>
+  </footer>
+</article>
+{% if page.comments %}{% include giscus.html %}{% endif %}
