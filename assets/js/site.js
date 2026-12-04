@@ -3,7 +3,7 @@
   var btn = document.querySelector('.theme-toggle');
 
   function current() {
-    return root.getAttribute('data-theme') === 'light' ? 'light' : 'dark';
+    return root.getAttribute('data-theme') === 'dark' ? 'dark' : 'light';
   }
 
   function giscusTheme() {
@@ -33,7 +33,7 @@
       root.setAttribute('data-theme', next);
       try { localStorage.setItem('theme', next); } catch (e) {}
       var meta = document.querySelector('meta[name="theme-color"]');
-      if (meta) meta.setAttribute('content', next === 'light' ? '#f6f3ec' : '#11131a');
+      if (meta) meta.setAttribute('content', next === 'dark' ? '#11131a' : '#faf8f3');
       updateLabel();
       syncGiscus();
     });

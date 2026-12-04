@@ -101,7 +101,7 @@ Open http://localhost:4000.
 | Colors and type      | `assets/css/site.css`, top of file |
 | About text           | `about.md`                        |
 
-The night theme is the default. Each reader's choice of night or light is saved in their browser.
+The off-white theme is the default. Readers can switch to the night theme; the choice is saved in their browser.
 
 ## Files
 
