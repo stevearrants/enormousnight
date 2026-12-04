@@ -57,9 +57,9 @@ links:
 # Get both values from https://giscus.app after enabling Discussions on the repo.
 giscus:
   repo: stevearrants/enormousnight
-  repo_id: ""
+  repo_id: "R_kgDOWEcpPA"
   category: Comments
-  category_id: ""
+  category_id: "DIC_kwDOWEcpPM4DMqG6"
 
 defaults:
   - scope:
