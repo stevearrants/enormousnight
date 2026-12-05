@@ -49,9 +49,9 @@ navigation:
 # Links page. Leave a value empty to hide it.
 links:
   substack: https://stevearrants.substack.com
-  linkedin: ""   # full URL, e.g. https://www.linkedin.com/in/yourname/
+  linkedin: https://www.linkedin.com/in/stevearrants/
   mastodon: ""   # full profile URL
-  bluesky: ""    # full profile URL
+  bluesky: https://bsky.app/profile/greenmountainbear.bsky.social
 
 # Comments (Giscus). Comments stay hidden until repo_id and category_id are filled in.
 # Get both values from https://giscus.app after enabling Discussions on the repo.
