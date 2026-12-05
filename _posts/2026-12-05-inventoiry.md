@@ -1,5 +1,5 @@
 ---
-title: **Inventory**
+title: Inventory
 tags: [poetry]
 ---
 **Inventory**

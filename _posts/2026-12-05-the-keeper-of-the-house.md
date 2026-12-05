@@ -1,5 +1,5 @@
 ---
-title: **The Keeper of the House**
+title: The Keeper of the House
 tags: [poetry]
 ---
 **The Keeping of the House**
