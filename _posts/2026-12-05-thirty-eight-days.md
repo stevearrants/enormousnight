@@ -1,8 +1,8 @@
 ---
-title: **Thirty-eight Days**
+title: Thirty-eight Days
 tags: [poetry]
 ---
-**Thirty-Eight Days**
+**Thirty-eight Days**
 
 I have stopped counting them aloud.
 A man who counts aloud

@@ -1,5 +1,5 @@
 ---
-title: **While You Are Away**
+title: While You Are Away
 tags: [poetry]
 ---
 
