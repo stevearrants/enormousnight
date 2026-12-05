@@ -6,11 +6,8 @@ tags: [poetry]
 **While You Are Away**
 
 Tell me, what is it you do  
-
 with the long hours of a life  
-
 when the one you love  
-
 has gone off to tend the far obligations of family?
 
 This is what I do.
