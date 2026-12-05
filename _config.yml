@@ -53,6 +53,9 @@ links:
   mastodon: ""   # full profile URL
   bluesky: ""    # full profile URL
 
+# Google Analytics 4 Measurement ID, e.g. G-ABC123XYZ. Leave empty to turn analytics off.
+google_analytics: ""
+
 # Comments (Giscus). Comments stay hidden until repo_id and category_id are filled in.
 # Get both values from https://giscus.app after enabling Discussions on the repo.
 giscus:
