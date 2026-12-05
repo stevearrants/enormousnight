@@ -35,8 +35,8 @@ He sleeps in his square of sun.
 I sit with my one cup of tea
 and let the day be exactly as long as it is.
 {: .poem} 
-And when you come home,
-and you will come home,
+And when you come home-
+and you will come home-
 I will not tell you I was lonely.
 I will tell you: the dog kept watch, and the mornings were kind, and I was here.
 {: .poem}
