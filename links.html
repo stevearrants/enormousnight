@@ -4,16 +4,16 @@ permalink: /links/
 ---
 <ul class="link-list">
   {% if site.links.substack != "" %}
-  <li><a href="{{ site.links.substack }}">Substack</a><span>Writing about technical writing</span></li>
+  <li><a href="{{ site.links.substack }}" target="_blank" rel="noopener">Substack</a><span>Writing about technical writing</span></li>
   {% endif %}
   {% if site.links.linkedin != "" %}
-  <li><a href="{{ site.links.linkedin }}">LinkedIn</a><span>Career history</span></li>
+  <li><a href="{{ site.links.linkedin }}" target="_blank" rel="noopener">LinkedIn</a><span>Career history</span></li>
   {% endif %}
   {% if site.links.mastodon != "" %}
-  <li><a rel="me" href="{{ site.links.mastodon }}">Mastodon</a><span>Short posts</span></li>
+  <li><a rel="me noopener" href="{{ site.links.mastodon }}" target="_blank">Mastodon</a><span>Short posts</span></li>
   {% endif %}
   {% if site.links.bluesky != "" %}
-  <li><a href="{{ site.links.bluesky }}">Bluesky</a><span>Short posts</span></li>
+  <li><a href="{{ site.links.bluesky }}" target="_blank" rel="noopener">Bluesky</a><span>Short posts</span></li>
   {% endif %}
   <li><a href="{{ '/feed.xml' | relative_url }}">RSS feed</a><span>New posts in your feed reader</span></li>
   <li><a href="mailto:{{ site.author.email }}">Email</a><span>{{ site.author.email }}</span></li>

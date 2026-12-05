@@ -2,9 +2,9 @@
   <div class="wrap footer-inner">
     <p>&copy; {{ site.time | date: "%Y" }} {{ site.author.name }}</p>
     <p>
-      <a href="{{ '/feed.xml' | relative_url }}" target="_blank" rel="noopener">RSS</a>
+      <a href="{{ '/feed.xml' | relative_url }}">RSS</a>
       {% if site.links.substack != "" %}<a href="{{ site.links.substack }}" target="_blank" rel="noopener">Substack</a>{% endif %}
-      <a href="{{ '/links/' | relative_url }}" target="_blank" rel="noopener">Links</a>
+      <a href="{{ '/links/' | relative_url }}">Links</a>
     </p>
   </div>
 </footer>
