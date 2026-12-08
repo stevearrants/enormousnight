@@ -13,7 +13,7 @@ has gone off to tend the far obligations of family?
 This is what I do.
 I rise. I let the old dog out
 into the gray coin of morning.
-His muzzle has gone white. So, I notice, has something in me.
+Her muzzle has gone white. So, I notice, has something in me.
 {: .poem} 
 We are slower than we were.
 We walk to the gate and back,
@@ -30,8 +30,8 @@ are left to the dog, or to me.
 I have stopped pretending this is a thing
 I can count, or bargain with, or refuse.
 {: .poem} 
-So we wait, he and I.
-He sleeps in his square of sun.
+So we wait, she and I.
+She sleeps in her square of sun.
 I sit with my one cup of tea
 and let the day be exactly as long as it is.
 {: .poem} 
