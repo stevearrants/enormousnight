@@ -29,7 +29,7 @@ The first, you break out of, shouting.
 The second, you sit in, quietly,
 because no one thinks to knock.
 {: .poem} 
-Evenings, the apartment hums
+Evenings, the kitchen hums
 its small appliance music.  
 I eat standing at the counter.
 The phone stays face-down and silent.
